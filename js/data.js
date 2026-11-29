@@ -47,7 +47,25 @@ window.ASAR_DATA = {
       altEn: 'Parent feedback: a WhatsApp chat saying her daughter enjoyed the lesson very much thanks to the teacher’s distinctive approach' },
     { img: 'assets/images/testimonials/t11.jpg', thumb: 'assets/images/testimonials/t11-640.jpg',
       alt: 'رأي ولي أمر: رسالة واتساب يقول فيها إن الطفل خرج من الحصة فرحًا ووصفها بأنها أحلى حصة في حياته',
-      altEn: 'Parent feedback: a WhatsApp message saying the child left the lesson happy and called it the best lesson of his life' }
+      altEn: 'Parent feedback: a WhatsApp message saying the child left the lesson happy and called it the best lesson of his life' },
+    { img: 'assets/images/testimonials/t12.jpg', thumb: 'assets/images/testimonials/t12-640.jpg',
+      alt: 'رأي ولي أمر: رسالة واتساب تمدح المعلمة وتصفها بالممتازة وطويلة البال وتدعو لها بالخير',
+      altEn: 'Parent feedback: a WhatsApp message praising the teacher as excellent and patient, with prayers for her' },
+    { img: 'assets/images/testimonials/t13.jpg', thumb: 'assets/images/testimonials/t13-640.jpg',
+      alt: 'رأي ولي أمر: محادثة واتساب حول تقرير الحلقة يبدي فيها إعجابه بالاهتمام وبإرسال تقرير بعد كل حصة',
+      altEn: 'Parent feedback: a WhatsApp chat about the lesson report, praising the care and the report sent after every lesson' },
+    { img: 'assets/images/testimonials/t14.jpg', thumb: 'assets/images/testimonials/t14-640.jpg',
+      alt: 'رأي ولي أمر: محادثة واتساب تذكر أن البنتين منار وملاك أعجبتهما الحصة والمعلمة',
+      altEn: 'Parent feedback: a WhatsApp chat saying both girls, Manar and Malak, liked the lesson and the teacher' },
+    { img: 'assets/images/testimonials/t15.jpg', thumb: 'assets/images/testimonials/t15-640.jpg',
+      alt: 'رأي ولي أمر: رسالة واتساب تصف المعلم بالممتاز وأسلوبه بالجميل',
+      altEn: 'Parent feedback: a WhatsApp message calling the teacher excellent and his approach lovely' },
+    { img: 'assets/images/testimonials/t16.jpg', thumb: 'assets/images/testimonials/t16-640.jpg',
+      alt: 'رأي ولي أمر: رسالة واتساب تذكر أن البنت تحب الحصة مع المعلمة ريهام',
+      altEn: 'Parent feedback: a WhatsApp message saying the girl loves the lesson with teacher Reham' },
+    { img: 'assets/images/testimonials/t17.jpg', thumb: 'assets/images/testimonials/t17-640.jpg',
+      alt: 'رأي ولي أمر: محادثة واتساب تذكر أن الحصة كانت جيدة والطفلة متقبلة وترغب في التسجيل مع الأكاديمية',
+      altEn: 'Parent feedback: a WhatsApp chat saying the lesson went well, the girl is receptive, and she wants to register with the academy' }
   ],
 
   /* صور رحلة أثر: أضف أي عدد من الصور هنا وسيظهر القسم تلقائيًا (القسم الفارغ يبقى مخفيًا).

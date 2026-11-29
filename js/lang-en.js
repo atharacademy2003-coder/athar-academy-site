@@ -121,7 +121,6 @@ window.ASAR_EN = {
  "footer.contact": "For contact and inquiries:",
  "footer.copy": "Akademy Asar — All rights reserved",
  "footer.follow": "Follow Us",
- "footer.ig.more": "For more, follow us on Instagram",
  "footer.links": "Quick Links",
  "footer.programs": "Programs",
  "footer.social.fb": "Akademy Asar on Facebook",

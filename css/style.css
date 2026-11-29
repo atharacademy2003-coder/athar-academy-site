@@ -882,10 +882,5 @@ html[lang="en"] .art-sec p { line-height: 1.8; font-size: 1.08rem; }
 .fam-ic .ic { width: 32px; height: 32px; }
 .fam-tag { padding: 9px 20px; font-size: 1.05rem; }
 
-/* ==== سطر متابعة الإنستجرام في الفوتر ==== */
-.footer-ig { margin-top: 16px; }
-.footer-ig a { color: var(--gold-300); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
-.footer-ig a:hover { color: var(--gold-400); }
-
 /* تكريم الشهر: البوسترات تعرض بنسبتها الطبيعية (عمودي/مربع) دون قص */
 .js-spotlight .zoom img { aspect-ratio: auto; height: auto; object-fit: contain; }
