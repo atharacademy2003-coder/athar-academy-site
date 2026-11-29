@@ -192,6 +192,12 @@ window.ASAR_DATA = {
       cap: 'أتم حفظ القرآن الكريم كاملًا بتقدير ممتاز — تحت إشراف المعلم أحمد سمير',
       capEn: 'Completed memorizing the entire Holy Quran with an excellent grade — supervised by Teacher Ahmed Samir',
       alt: 'شهادة تفوق: الطالب أبيان، أتم حفظ القرآن الكريم كاملًا بتقدير ممتاز، تحت إشراف المعلم أحمد سمير',
-      altEn: 'Certificate of excellence: student Abyan completed memorizing the entire Holy Quran with an excellent grade, supervised by Teacher Ahmed Samir' }
+      altEn: 'Certificate of excellence: student Abyan completed memorizing the entire Holy Quran with an excellent grade, supervised by Teacher Ahmed Samir' },
+    { img: 'assets/images/achievements/achievement-5.jpg', thumb: 'assets/images/achievements/achievement-5-720.jpg',
+      title: 'الطالب عمر أيمن', titleEn: 'Student Omar Ayman',
+      cap: 'أتم حفظ سورة ص بتقدير ممتاز — تحت إشراف المعلم بسام التابعي',
+      capEn: 'Completed memorizing Surah Sad with an excellent grade — supervised by Teacher Bassam Al-Tabei',
+      alt: 'شهادة تفوق: الطالب عمر أيمن، أتم حفظ سورة ص بتقدير ممتاز، تحت إشراف المعلم بسام التابعي',
+      altEn: 'Certificate of excellence: student Omar Ayman completed memorizing Surah Sad with an excellent grade, supervised by Teacher Bassam Al-Tabei' }
   ]
 };
