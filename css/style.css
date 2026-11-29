@@ -884,3 +884,7 @@ html[lang="en"] .art-sec p { line-height: 1.8; font-size: 1.08rem; }
 
 /* تكريم الشهر: البوسترات تعرض بنسبتها الطبيعية (عمودي/مربع) دون قص */
 .js-spotlight .zoom img { aspect-ratio: auto; height: auto; object-fit: contain; }
+
+/* أغلفة المقالات المصوّرة */
+.acard-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.article-cover { width: 100%; aspect-ratio: 1120 / 490; object-fit: cover; border-radius: var(--r); box-shadow: var(--shadow); margin-bottom: 28px; background: var(--emerald-800); }
