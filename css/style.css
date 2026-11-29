@@ -869,3 +869,20 @@ html[lang="en"] .art-sec p { line-height: 1.8; font-size: 1.08rem; }
 .bd-taj { flex-basis: calc(25% - 18px); }
 .flex-break { flex-basis: 100%; height: 0; }
 .bd-sanea, .bd-taj { flex-basis: calc(33.333% - 18px); }
+
+
+/* ==== تكبير قسم خصومات العائلات (صفحة الباقات) ==== */
+.fam-section { padding-block: clamp(64px, 8vw, 110px); }
+.fam-copy .eyebrow { font-size: 1.05rem; }
+.fam-copy .section-title { font-size: clamp(2.2rem, 4.5vw, 3.1rem); }
+.fam-copy .section-lead { font-size: 1.2rem; }
+.fam-tier { padding: 30px 34px; gap: 20px; }
+.fam-tier h3 { font-size: 1.45rem; }
+.fam-ic { width: 64px; height: 64px; border-radius: 18px; }
+.fam-ic .ic { width: 32px; height: 32px; }
+.fam-tag { padding: 9px 20px; font-size: 1.05rem; }
+
+/* ==== سطر متابعة الإنستجرام في الفوتر ==== */
+.footer-ig { margin-top: 16px; }
+.footer-ig a { color: var(--gold-300); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.footer-ig a:hover { color: var(--gold-400); }
