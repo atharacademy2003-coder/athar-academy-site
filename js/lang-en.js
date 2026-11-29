@@ -468,7 +468,7 @@ window.ASAR_EN = {
  "team.teachers": "Our Teachers",
  "spot.eyebrow": "Honoring Excellence",
  "spot.hero.lead": "At Akademy Asar, we celebrate the most outstanding of our teachers every month, in recognition of their efforts and dedication to teaching the Book of Allah.",
- "spot.students.desc": "Coming soon: we will celebrate our outstanding students here every month.",
+ "spot.students.desc": "Every month we celebrate the outstanding male and female students on their journey with the Quran.",
  "spot.students.title": "Student of the Month",
  "spot.teachers.desc": "Every month we honor a teacher whose dedication and impact on their students stood out.",
  "spot.teachers.title": "Teachers of the Month",

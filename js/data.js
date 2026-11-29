@@ -69,7 +69,28 @@ window.ASAR_DATA = {
         altEn: 'Teacher of the Month congratulation poster: Teacher Eman Osama, in recognition of her outstanding efforts in teaching the Book of Allah' },
       { img: 'assets/images/spotlight/sara-mohy-eldeen.jpg', thumb: 'assets/images/spotlight/sara-mohy-eldeen-720.jpg',
         alt: 'بوستر تهنئة معلم الشهر: المعلمة سارة محي الدين، تقديرًا لجهودها المتميزة وعطائها في تعليم كتاب الله',
-        altEn: 'Teacher of the Month congratulation poster: Teacher Sara Mohy Eldeen, in recognition of her outstanding efforts in teaching the Book of Allah' }
+        altEn: 'Teacher of the Month congratulation poster: Teacher Sara Mohy Eldeen, in recognition of her outstanding efforts in teaching the Book of Allah' },
+      { img: 'assets/images/spotlight/umm-rozien-samru.jpg', thumb: 'assets/images/spotlight/umm-rozien-samru-720.jpg',
+        alt: 'بوستر تهنئة طالب الشهر: الطالبة أم روزين وسمرو',
+        altEn: 'Student of the Month congratulation poster: student Umm Rozien and Samru' },
+      { img: 'assets/images/spotlight/umm-yousef-dalida.jpg', thumb: 'assets/images/spotlight/umm-yousef-dalida-720.jpg',
+        alt: 'بوستر تهنئة طالب الشهر: الطالبة أم يوسف وداليدا',
+        altEn: 'Student of the Month congratulation poster: student Umm Yousef and Dalida' },
+      { img: 'assets/images/spotlight/almottaz-al-mahrami.jpg', thumb: 'assets/images/spotlight/almottaz-al-mahrami-720.jpg',
+        alt: 'بوستر تهنئة طالب الشهر: الطالب المعتز بن أحمد المحرمي',
+        altEn: 'Student of the Month congratulation poster: student Al-Mu’taz bin Ahmed Al-Mahrami' },
+      { img: 'assets/images/spotlight/ruba-al-mahrami.jpg', thumb: 'assets/images/spotlight/ruba-al-mahrami-720.jpg',
+        alt: 'بوستر تهنئة طالب الشهر: الطالبة ربي بنت أحمد المحرمي',
+        altEn: 'Student of the Month congratulation poster: student Ruba bint Ahmed Al-Mahrami' },
+      { img: 'assets/images/spotlight/anfal-al-wuhaibiya.jpg', thumb: 'assets/images/spotlight/anfal-al-wuhaibiya-720.jpg',
+        alt: 'بوستر تهنئة طالب الشهر: الطالبة أنفال بنت أيوب الوهيبية',
+        altEn: 'Student of the Month congratulation poster: student Anfal bint Ayoub Al-Wuhaibiya' },
+      { img: 'assets/images/spotlight/mohamed-al-maamari.jpg', thumb: 'assets/images/spotlight/mohamed-al-maamari-720.jpg',
+        alt: 'بوستر تهنئة طالب الشهر: الطالب محمد سليمان المعمري',
+        altEn: 'Student of the Month congratulation poster: student Mohamed Suleiman Al-Maamari' },
+      { img: 'assets/images/spotlight/rashid-al-maamari.jpg', thumb: 'assets/images/spotlight/rashid-al-maamari-720.jpg',
+        alt: 'بوستر تهنئة طالب الشهر: الطالب راشد سليمان المعمري',
+        altEn: 'Student of the Month congratulation poster: student Rashid Suleiman Al-Maamari' }
     ]
   },
 
@@ -96,7 +117,36 @@ window.ASAR_DATA = {
         alt: 'بوستر تهنئة معلم الشهر: المعلمة سارة محي الدين، تقديرًا لجهودها المتميزة وعطائها في تعليم كتاب الله',
         altEn: 'Teacher of the Month congratulation poster: Teacher Sara Mohy Eldeen, in recognition of her outstanding efforts in teaching the Book of Allah' }
     ],
-    students: []
+    students: [
+      { img: 'assets/images/spotlight/umm-rozien-samru.jpg', thumb: 'assets/images/spotlight/umm-rozien-samru-720.jpg',
+        name: 'الطالبة أم روزين وسمرو', nameEn: 'Student Umm Rozien and Samru', cap: 'طالب الشهر', capEn: 'Student of the Month',
+        alt: 'بوستر تهنئة طالب الشهر: الطالبة أم روزين وسمرو',
+        altEn: 'Student of the Month congratulation poster: student Umm Rozien and Samru' },
+      { img: 'assets/images/spotlight/umm-yousef-dalida.jpg', thumb: 'assets/images/spotlight/umm-yousef-dalida-720.jpg',
+        name: 'الطالبة أم يوسف وداليدا', nameEn: 'Student Umm Yousef and Dalida', cap: 'طالب الشهر', capEn: 'Student of the Month',
+        alt: 'بوستر تهنئة طالب الشهر: الطالبة أم يوسف وداليدا',
+        altEn: 'Student of the Month congratulation poster: student Umm Yousef and Dalida' },
+      { img: 'assets/images/spotlight/almottaz-al-mahrami.jpg', thumb: 'assets/images/spotlight/almottaz-al-mahrami-720.jpg',
+        name: 'الطالب المعتز بن أحمد المحرمي', nameEn: 'Student Al-Mu’taz bin Ahmed Al-Mahrami', cap: 'طالب الشهر', capEn: 'Student of the Month',
+        alt: 'بوستر تهنئة طالب الشهر: الطالب المعتز بن أحمد المحرمي',
+        altEn: 'Student of the Month congratulation poster: student Al-Mu’taz bin Ahmed Al-Mahrami' },
+      { img: 'assets/images/spotlight/ruba-al-mahrami.jpg', thumb: 'assets/images/spotlight/ruba-al-mahrami-720.jpg',
+        name: 'الطالبة ربي بنت أحمد المحرمي', nameEn: 'Student Ruba bint Ahmed Al-Mahrami', cap: 'طالب الشهر', capEn: 'Student of the Month',
+        alt: 'بوستر تهنئة طالب الشهر: الطالبة ربي بنت أحمد المحرمي',
+        altEn: 'Student of the Month congratulation poster: student Ruba bint Ahmed Al-Mahrami' },
+      { img: 'assets/images/spotlight/anfal-al-wuhaibiya.jpg', thumb: 'assets/images/spotlight/anfal-al-wuhaibiya-720.jpg',
+        name: 'الطالبة أنفال بنت أيوب الوهيبية', nameEn: 'Student Anfal bint Ayoub Al-Wuhaibiya', cap: 'طالب الشهر', capEn: 'Student of the Month',
+        alt: 'بوستر تهنئة طالب الشهر: الطالبة أنفال بنت أيوب الوهيبية',
+        altEn: 'Student of the Month congratulation poster: student Anfal bint Ayoub Al-Wuhaibiya' },
+      { img: 'assets/images/spotlight/mohamed-al-maamari.jpg', thumb: 'assets/images/spotlight/mohamed-al-maamari-720.jpg',
+        name: 'الطالب محمد سليمان المعمري', nameEn: 'Student Mohamed Suleiman Al-Maamari', cap: 'طالب الشهر', capEn: 'Student of the Month',
+        alt: 'بوستر تهنئة طالب الشهر: الطالب محمد سليمان المعمري',
+        altEn: 'Student of the Month congratulation poster: student Mohamed Suleiman Al-Maamari' },
+      { img: 'assets/images/spotlight/rashid-al-maamari.jpg', thumb: 'assets/images/spotlight/rashid-al-maamari-720.jpg',
+        name: 'الطالب راشد سليمان المعمري', nameEn: 'Student Rashid Suleiman Al-Maamari', cap: 'طالب الشهر', capEn: 'Student of the Month',
+        alt: 'بوستر تهنئة طالب الشهر: الطالب راشد سليمان المعمري',
+        altEn: 'Student of the Month congratulation poster: student Rashid Suleiman Al-Maamari' }
+    ]
   },
 
   /* شهادات الطلاب كما كانت في الموقع الأصلي — يلزم تأكيد موافقة أولياء الأمور على نشرها قبل الإطلاق */
