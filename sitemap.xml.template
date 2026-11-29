@@ -22,6 +22,7 @@
   <url><loc>SITE_URL/about.html</loc><priority>0.7</priority></url>
   <url><loc>SITE_URL/team.html</loc><priority>0.7</priority></url>
   <url><loc>SITE_URL/achievements.html</loc><priority>0.6</priority></url>
+  <url><loc>SITE_URL/teacher-of-the-month.html</loc><priority>0.6</priority></url>
   <url><loc>SITE_URL/blog.html</loc><priority>0.7</priority></url>
   <url><loc>SITE_URL/articles/winter-quran-nights.html</loc><priority>0.6</priority></url>
   <url><loc>SITE_URL/articles/prepare-for-ramadan.html</loc><priority>0.6</priority></url>

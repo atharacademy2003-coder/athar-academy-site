@@ -34,6 +34,7 @@
     renderTestimonials(data);
     renderAchievements(data);
     renderGalleries(data);
+    renderSpotlight(data);
     setupCarousels();
     var lightbox = setupLightbox();
     setupTeamModal();
@@ -215,6 +216,43 @@
         cap.innerHTML = '<strong data-t-ar="' + esc(a.title || '') + '" data-t-en="' + esc(a.titleEn || a.title || '') + '"></strong><span data-t-ar="' + esc(a.cap || '') + '" data-t-en="' + esc(a.capEn || a.cap || '') + '"></span>';
         fig.appendChild(btn);
         if (a.title || a.cap) fig.appendChild(cap);
+        wrap.appendChild(fig);
+      });
+    });
+  }
+
+  /* ===== تكريم الشهر: معلم الشهر وطالب الشهر (من data.js) — القسم الفارغ يبقى مخفيًا ===== */
+  function renderSpotlight(data) {
+    var sp = data.spotlight || {};
+    document.querySelectorAll('.js-spotlight').forEach(function (wrap) {
+      var kind = wrap.getAttribute('data-kind') || 'teachers';
+      var list = sp[kind] || [];
+      var section = wrap.closest('section');
+      if (!list.length) { if (section) section.hidden = true; return; }
+      if (section) section.hidden = false;
+      list.forEach(function (t) {
+        var fig = document.createElement('figure');
+        fig.className = 'cert reveal visible';
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'zoom';
+        btn.setAttribute('data-lightbox', 'spotlight-' + kind);
+        btn.setAttribute('data-full', t.img);
+        btn.setAttribute('data-alt-ar', t.alt || '');
+        btn.setAttribute('data-alt-en', t.altEn || t.alt || '');
+        btn.setAttribute('data-cap-ar', (t.name ? t.name + ' — ' : '') + (t.cap || ''));
+        btn.setAttribute('data-cap-en', (t.nameEn ? t.nameEn + ' — ' : '') + (t.capEn || t.cap || ''));
+        var img = document.createElement('img');
+        img.src = t.thumb || t.img;
+        img.loading = 'lazy';
+        img.decoding = 'async';
+        img.width = 720; img.height = 1080;
+        btn.appendChild(img);
+        btn.insertAdjacentHTML('beforeend', '<span class="zoom-hint">' + ICON_ZOOM + '</span>');
+        var cap = document.createElement('figcaption');
+        cap.innerHTML = '<strong data-t-ar="' + esc(t.name || '') + '" data-t-en="' + esc(t.nameEn || t.name || '') + '"></strong><span data-t-ar="' + esc(t.cap || '') + '" data-t-en="' + esc(t.capEn || t.cap || '') + '"></span>';
+        fig.appendChild(btn);
+        if (t.name || t.cap) fig.appendChild(cap);
         wrap.appendChild(fig);
       });
     });

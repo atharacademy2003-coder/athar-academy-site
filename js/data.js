@@ -57,7 +57,46 @@ window.ASAR_DATA = {
     plan: [],        /* خطة العمل */
     monthly: [],     /* التقرير الشهري */
     challenges: [],  /* التحديات */
-    spotlight: []    /* معلم الشهر وطالب الشهر */
+    spotlight: [     /* معلم الشهر وطالب الشهر */
+      { img: 'assets/images/spotlight/reham-oraby.jpg', thumb: 'assets/images/spotlight/reham-oraby-720.jpg',
+        alt: 'بوستر تهنئة معلم الشهر: المعلمة ريهام عربي، تقديرًا لجهودها المتميزة وعطائها في تعليم كتاب الله',
+        altEn: 'Teacher of the Month congratulation poster: Teacher Reham Oraby, in recognition of her outstanding efforts in teaching the Book of Allah' },
+      { img: 'assets/images/spotlight/ahmed-el-shennawy.jpg', thumb: 'assets/images/spotlight/ahmed-el-shennawy-720.jpg',
+        alt: 'بوستر تهنئة معلم الشهر: المعلم أحمد الشناوي، تقديرًا لجهوده المتميزة وعطائه في تعليم كتاب الله',
+        altEn: 'Teacher of the Month congratulation poster: Teacher Ahmed El-Shennawy, in recognition of his outstanding efforts in teaching the Book of Allah' },
+      { img: 'assets/images/spotlight/eman-osama.jpg', thumb: 'assets/images/spotlight/eman-osama-720.jpg',
+        alt: 'بوستر تهنئة معلم الشهر: المعلمة إيمان أسامة، تقديرًا لجهودها المتميزة وعطائها في تعليم كتاب الله',
+        altEn: 'Teacher of the Month congratulation poster: Teacher Eman Osama, in recognition of her outstanding efforts in teaching the Book of Allah' },
+      { img: 'assets/images/spotlight/sara-mohy-eldeen.jpg', thumb: 'assets/images/spotlight/sara-mohy-eldeen-720.jpg',
+        alt: 'بوستر تهنئة معلم الشهر: المعلمة سارة محي الدين، تقديرًا لجهودها المتميزة وعطائها في تعليم كتاب الله',
+        altEn: 'Teacher of the Month congratulation poster: Teacher Sara Mohy Eldeen, in recognition of her outstanding efforts in teaching the Book of Allah' }
+    ]
+  },
+
+  /* تكريم الشهر — صفحة معلم الشهر.
+     لإضافة تكريم جديد: ضع البوستر في assets/images/spotlight/ (ونسخة مصغّرة عرضها 720px باسم name-720.jpg)
+     ثم أضف سطرًا في teachers أو students: img + thumb + name/nameEn + cap/capEn + alt/altEn.
+     القسم الفارغ يبقى مخفيًا تلقائيًا (طالب الشهر جاهز ويظهر عند إضافة أول عنصر). */
+  spotlight: {
+    teachers: [
+      { img: 'assets/images/spotlight/reham-oraby.jpg', thumb: 'assets/images/spotlight/reham-oraby-720.jpg',
+        name: 'المعلمة ريهام عربي', nameEn: 'Teacher Reham Oraby', cap: 'معلم الشهر', capEn: 'Teacher of the Month',
+        alt: 'بوستر تهنئة معلم الشهر: المعلمة ريهام عربي، تقديرًا لجهودها المتميزة وعطائها في تعليم كتاب الله',
+        altEn: 'Teacher of the Month congratulation poster: Teacher Reham Oraby, in recognition of her outstanding efforts in teaching the Book of Allah' },
+      { img: 'assets/images/spotlight/ahmed-el-shennawy.jpg', thumb: 'assets/images/spotlight/ahmed-el-shennawy-720.jpg',
+        name: 'المعلم أحمد الشناوي', nameEn: 'Teacher Ahmed El-Shennawy', cap: 'معلم الشهر', capEn: 'Teacher of the Month',
+        alt: 'بوستر تهنئة معلم الشهر: المعلم أحمد الشناوي، تقديرًا لجهوده المتميزة وعطائه في تعليم كتاب الله',
+        altEn: 'Teacher of the Month congratulation poster: Teacher Ahmed El-Shennawy, in recognition of his outstanding efforts in teaching the Book of Allah' },
+      { img: 'assets/images/spotlight/eman-osama.jpg', thumb: 'assets/images/spotlight/eman-osama-720.jpg',
+        name: 'المعلمة إيمان أسامة', nameEn: 'Teacher Eman Osama', cap: 'معلم الشهر', capEn: 'Teacher of the Month',
+        alt: 'بوستر تهنئة معلم الشهر: المعلمة إيمان أسامة، تقديرًا لجهودها المتميزة وعطائها في تعليم كتاب الله',
+        altEn: 'Teacher of the Month congratulation poster: Teacher Eman Osama, in recognition of her outstanding efforts in teaching the Book of Allah' },
+      { img: 'assets/images/spotlight/sara-mohy-eldeen.jpg', thumb: 'assets/images/spotlight/sara-mohy-eldeen-720.jpg',
+        name: 'المعلمة سارة محي الدين', nameEn: 'Teacher Sara Mohy Eldeen', cap: 'معلم الشهر', capEn: 'Teacher of the Month',
+        alt: 'بوستر تهنئة معلم الشهر: المعلمة سارة محي الدين، تقديرًا لجهودها المتميزة وعطائها في تعليم كتاب الله',
+        altEn: 'Teacher of the Month congratulation poster: Teacher Sara Mohy Eldeen, in recognition of her outstanding efforts in teaching the Book of Allah' }
+    ],
+    students: []
   },
 
   /* شهادات الطلاب كما كانت في الموقع الأصلي — يلزم تأكيد موافقة أولياء الأمور على نشرها قبل الإطلاق */
