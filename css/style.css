@@ -820,13 +820,13 @@ html[lang="en"] .art-sec p { line-height: 1.8; font-size: 1.08rem; }
 .sstep { display: flex; flex-direction: column; gap: 16px; }
 .sstep .zoom { padding: 8px; background: rgba(255,255,255,.96); }
 .sstep .zoom img { aspect-ratio: auto; height: auto; object-fit: contain; }
-.step-badge { position: absolute; inset-block-start: -14px; inset-inline-start: -10px; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--gold-400); color: var(--emerald-950); font-family: var(--font-head); font-weight: 900; box-shadow: var(--shadow); }
+.step-badge { z-index: 3; position: absolute; inset-block-start: -14px; inset-inline-start: -10px; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--gold-400); color: var(--emerald-950); font-family: var(--font-head); font-weight: 900; box-shadow: var(--shadow); }
 .sstep-text h3 { color: #fff; font-family: var(--font-head); font-weight: 800; font-size: 1.15rem; margin-bottom: 4px; }
 .sstep-text p { color: rgba(255,255,255,.76); font-size: .96rem; }
 
 /* «كيف تبدأ معنا» — creative scroll journey: dashed path draws across, steps slide in alternately along it, badges pop */
 .js .ssteps.reveal { opacity: 1; transform: none; transition: none; }
-.ssteps::after { content: ""; position: absolute; inset-inline: 26px; inset-block-start: 5px; height: 3px; border-radius: 3px; background: repeating-linear-gradient(90deg, var(--gold-400) 0 12px, transparent 12px 22px); opacity: .55; transform-origin: right; pointer-events: none; }
+.ssteps::after { content: ""; position: absolute; inset-inline: 26px; inset-block-start: 5px; height: 3px; border-radius: 3px; background: repeating-linear-gradient(90deg, var(--gold-400) 0 12px, transparent 12px 22px); opacity: .55; transform-origin: right; pointer-events: none; z-index: 2; }
 [dir="ltr"] .ssteps::after { transform-origin: left; }
 .js .ssteps.reveal::after { transform: scaleX(0); transition: transform 1.5s var(--ease) .25s; }
 .js .ssteps.reveal.visible::after { transform: scaleX(1); }
