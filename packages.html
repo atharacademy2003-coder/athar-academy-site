@@ -97,7 +97,7 @@ var d=document.documentElement;d.classList.add('js');d.lang=l;d.dir=l==='ar'?'rt
       <p class="pk-builder-p" data-i18n="pk.builder.p">اختر مدة الحصة والباقة المناسبة، واضغط الزر لتُفتح محادثة واتساب برسالة طلب مكتوبة جاهزة.</p>
       <div class="pk-builder-grid">
         <div class="pk-opt-group">
-          <span class="pk-opt-label" id="pkDurLabel" data-i18n="pk.builder.dur">مدة الحصة</span>
+          <span class="pk-opt-label" id="pkDurLabel"><span class="pk-step" aria-hidden="true">1</span><span data-i18n="pk.builder.dur">مدة الحصة</span></span>
           <div class="pk-opts" role="radiogroup" aria-labelledby="pkDurLabel" id="pkDurOpts">
             <button type="button" class="pk-opt is-active" role="radio" aria-checked="true" data-value="30"><bdi>30</bdi> <span data-i18n="pk.builder.min">دقيقة</span></button>
             <button type="button" class="pk-opt" role="radio" aria-checked="false" data-value="45"><bdi>45</bdi> <span data-i18n="pk.builder.min">دقيقة</span></button>
@@ -105,7 +105,7 @@ var d=document.documentElement;d.classList.add('js');d.lang=l;d.dir=l==='ar'?'rt
           </div>
         </div>
         <div class="pk-opt-group">
-          <span class="pk-opt-label" id="pkPackLabel" data-i18n="pk.builder.pack">الباقة الشهرية</span>
+          <span class="pk-opt-label" id="pkPackLabel"><span class="pk-step" aria-hidden="true">2</span><span data-i18n="pk.builder.pack">الباقة الشهرية</span></span>
           <div class="pk-opts" role="radiogroup" aria-labelledby="pkPackLabel" id="pkPackOpts">
             <button type="button" class="pk-opt" role="radio" aria-checked="false" data-value="4"><bdi>4</bdi> <span data-i18n="pk.builder.sessions">حصص شهريًا</span></button>
             <button type="button" class="pk-opt is-active" role="radio" aria-checked="true" data-value="8"><bdi>8</bdi> <span data-i18n="pk.builder.sessions">حصص شهريًا</span></button>
@@ -114,7 +114,7 @@ var d=document.documentElement;d.classList.add('js');d.lang=l;d.dir=l==='ar'?'rt
           </div>
         </div>
       </div>
-      <p class="pk-builder-action"><a class="btn btn-gold btn-lg" id="pkBuilderCta" href="https://wa.me/201041175976" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" class="ic ic-fill" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2Zm0 18.15h-.01c-1.5 0-2.97-.4-4.25-1.17l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.16 8.24Z"/></svg><span data-i18n="pk.builder.cta">اطلب الباقة عبر واتساب</span></a></p>
+      <p class="pk-builder-action"><span class="pk-step pk-step-cta" aria-hidden="true">3</span><a class="btn btn-gold btn-lg" id="pkBuilderCta" href="https://wa.me/201041175976" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" class="ic ic-fill" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2Zm0 18.15h-.01c-1.5 0-2.97-.4-4.25-1.17l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.16 8.24Z"/></svg><span data-i18n="pk.builder.cta">اطلب الباقة عبر واتساب</span></a></p>
       <p class="pk-builder-hint" data-i18n="pk.builder.hint">تُكتب الرسالة تلقائيًا بالباقة والمدة اللتين اخترتهما، وتصلك الأسعار والتفاصيل داخل المحادثة.</p>
     </div>
     <div class="plan-info">

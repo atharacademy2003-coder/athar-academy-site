@@ -749,7 +749,7 @@ html[lang="en"] .art-sec p { line-height: 1.8; font-size: 1.08rem; }
 /* الباقات */
 .plans { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(14px, 2vw, 24px); }
 .plan {
-  position: relative; overflow: hidden; padding: 30px 24px 26px; background: var(--paper); border: 1px solid var(--line);
+  position: relative; overflow: hidden; padding: 30px 24px 26px; background: var(--paper); border: 1px solid var(--line); border-top: 3px solid var(--gold-400);
   border-radius: var(--r-lg); box-shadow: var(--shadow-sm); text-align: center; transition: transform .35s var(--ease), box-shadow .35s var(--ease), border-color .3s;
 }
 .plan:hover { transform: translateY(-5px); box-shadow: var(--shadow); border-color: var(--gold-400); }
@@ -764,17 +764,20 @@ html[lang="en"] .art-sec p { line-height: 1.8; font-size: 1.08rem; }
 .plan-info { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
 
 /* ===== مُنشئ طلب الباقة ===== */
-.pk-builder { margin-top: clamp(20px, 3vw, 34px); padding: clamp(18px, 3vw, 30px); background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--shadow-sm); text-align: center; }
-.pk-builder-title { font-family: var(--font-head); font-weight: 800; color: var(--emerald-900); font-size: 1.3rem; margin: 0 0 6px; }
-.pk-builder-p { color: var(--muted); font-size: .98rem; margin: 0 0 18px; }
-.pk-builder-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 18px; }
-.pk-opt-label { display: block; font-weight: 700; color: var(--emerald-900); margin-bottom: 8px; font-size: .95rem; }
+.pk-builder { margin-top: clamp(20px, 3vw, 34px); padding: clamp(20px, 3.2vw, 34px); background: linear-gradient(165deg, var(--emerald-900), var(--emerald-950)); border: 1px solid rgba(228,208,154,.35); border-radius: var(--r-lg); box-shadow: var(--shadow-lg); text-align: center; color: #fff; }
+.pk-builder-title { font-family: var(--font-head); font-weight: 800; color: var(--gold-300); font-size: 1.35rem; margin: 0 0 6px; }
+.pk-builder-p { color: rgba(255,255,255,.78); font-size: .98rem; margin: 0 0 20px; max-width: 60ch; margin-inline: auto; }
+.pk-builder-grid { display: grid; grid-template-columns: 1fr 1.35fr; gap: 16px; margin-bottom: 20px; }
+.pk-opt-group { padding: 16px 14px; background: rgba(255,255,255,.05); border: 1px solid rgba(228,208,154,.22); border-radius: var(--r); }
+.pk-opt-label { display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 700; color: var(--gold-200); margin-bottom: 10px; font-size: .98rem; }
+.pk-step { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--gold-400); color: var(--emerald-950); font-family: var(--font-head); font-weight: 800; font-size: .85rem; line-height: 1; flex: none; }
+.pk-step-cta { margin-inline-end: 10px; vertical-align: middle; }
+.pk-builder-action { display: flex; align-items: center; justify-content: center; margin: 4px 0 10px; }
 .pk-opts { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
-.pk-opt { cursor: pointer; font-family: inherit; font-size: .95rem; font-weight: 700; color: var(--emerald-900); background: #fff; border: 1.5px solid var(--line); border-radius: 999px; padding: 8px 16px; transition: border-color .2s, background .2s, color .2s, transform .15s; }
-.pk-opt:hover { border-color: var(--gold-500); transform: translateY(-1px); }
-.pk-opt.is-active { background: var(--emerald-900); color: var(--gold-300); border-color: var(--emerald-900); }
-.pk-builder-action { margin: 4px 0 10px; }
-.pk-builder-hint { color: var(--muted); font-size: .85rem; margin: 0; }
+.pk-opt { cursor: pointer; font-family: inherit; font-size: .95rem; font-weight: 700; color: #fff; background: rgba(255,255,255,.07); border: 1.5px solid rgba(228,208,154,.4); border-radius: 999px; padding: 8px 16px; transition: border-color .2s, background .2s, color .2s, transform .15s; }
+.pk-opt:hover { border-color: var(--gold-400); transform: translateY(-1px); }
+.pk-opt.is-active { background: var(--gold-400); color: var(--emerald-950); border-color: var(--gold-400); }
+.pk-builder-hint { color: rgba(255,255,255,.62); font-size: .85rem; margin: 0; }
 @media (max-width: 640px) { .pk-builder-grid { grid-template-columns: 1fr; } }
 
 /* ===== بطاقات النماذج (ملفات PDF) ===== */
