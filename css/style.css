@@ -826,7 +826,7 @@ html[lang="en"] .art-sec p { line-height: 1.8; font-size: 1.08rem; }
 
 /* «كيف تبدأ معنا» — creative scroll journey: dashed path draws across, steps slide in alternately along it, badges pop */
 .js .ssteps.reveal { opacity: 1; transform: none; transition: none; }
-.ssteps::after { content: ""; position: absolute; inset-inline: 26px; inset-block-start: 5px; height: 3px; border-radius: 3px; background: repeating-linear-gradient(90deg, var(--gold-400) 0 12px, transparent 12px 22px); opacity: .55; transform-origin: right; pointer-events: none; z-index: 2; }
+.ssteps::after { content: ""; position: absolute; inset-inline: 26px; inset-block-start: 5px; height: 4px; border-radius: 4px; background: repeating-linear-gradient(90deg, var(--gold-400) 0 14px, transparent 14px 24px); opacity: .9; transform-origin: right; pointer-events: none; z-index: 2; }
 [dir="ltr"] .ssteps::after { transform-origin: left; }
 .js .ssteps.reveal::after { transform: scaleX(0); transition: transform 1.5s var(--ease) .25s; }
 .js .ssteps.reveal.visible::after { transform: scaleX(1); }
