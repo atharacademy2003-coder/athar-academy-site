@@ -215,7 +215,7 @@
   .timeline::before { inset-inline-start: 19px; }
   .stage-body { padding: 18px; }
 }
-@media (max-width: 1024px) { .levels { grid-template-columns: repeat(3, 1fr); } .points-grid, .majalis-grid { grid-template-columns: 1fr; } .majalis-img { max-width: 420px; margin-inline: auto; } .jposters { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 620px) { .levels { grid-template-columns: repeat(2, 1fr); gap: 10px; } .jposters { grid-template-columns: 1fr; } .jp { max-width: 420px; margin-inline: auto; } }
+@media (max-width: 1024px) { .levels { grid-template-columns: repeat(3, 1fr); } .points-grid, .majalis-grid { grid-template-columns: 1fr; } .majalis-img { max-width: 420px; margin-inline: auto; } }
+@media (max-width: 620px) { .levels { grid-template-columns: repeat(2, 1fr); gap: 10px; } .jp { max-width: 420px; margin-inline: auto; } }
 @media (max-width: 760px) { .badges { grid-template-columns: repeat(2, 1fr); } .bd, .bd-sanea, .bd-safeer, .bd-taj { grid-column: span 1; } .bd-overview, .bd-sanea { grid-column: 1 / -1; } .bd-overview, .bd-sanea { max-width: none; } }
 @media (max-width: 760px) { .bd, .bd-sanea, .bd-safeer, .bd-taj { flex-basis: calc(50% - 8px); } .bd-overview, .bd-sanea { flex-basis: 100%; } }

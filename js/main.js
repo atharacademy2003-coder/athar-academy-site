@@ -40,6 +40,7 @@
     setupTeamModal();
     setupWaLabel();
     setupProgress();
+    setupJourneyStack();
     if (lightbox) lightbox.ready = true;
 
     /* تحديث النصوص الديناميكية (alt/captions) عند تبديل اللغة */
@@ -453,6 +454,27 @@
       wrap.classList.add('label-hidden');
       try { localStorage.setItem(KEY, '1'); } catch (e) {}
     });
+  }
+
+  /* ===== رحلة الأثر: الصور تتراكب من ورا بعض مع السكرول ===== */
+  function setupJourneyStack() {
+    var cards = document.querySelectorAll('.jposters .jp');
+    if (cards.length < 2) return;
+    var ticking = false;
+    function upd() {
+      for (var i = 0; i < cards.length - 1; i++) {
+        var r = cards[i].getBoundingClientRect();
+        var n = cards[i + 1].getBoundingClientRect();
+        var overlap = Math.min(1, Math.max(0, (r.bottom - n.top) / r.height));
+        var s = 1 - overlap * 0.08;
+        cards[i].style.transform = 'scale(' + s.toFixed(3) + ')';
+        cards[i].style.filter = 'brightness(' + (1 - overlap * 0.18).toFixed(3) + ')';
+      }
+      ticking = false;
+    }
+    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
+    window.addEventListener('resize', upd);
+    upd();
   }
 
   /* ===== شريط تقدم قراءة المقال ===== */

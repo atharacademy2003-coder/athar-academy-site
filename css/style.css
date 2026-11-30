@@ -816,35 +816,13 @@ html[lang="en"] .art-sec p { line-height: 1.8; font-size: 1.08rem; }
 .price-cta p { color: rgba(255,255,255,.8); max-width: 52ch; }
 
 /* خطوات البدء المصورة */
-.ssteps { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(14px, 2vw, 26px); }
+.ssteps { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(14px, 2vw, 26px); }
 .sstep { display: flex; flex-direction: column; gap: 16px; }
 .sstep .zoom { padding: 8px; background: rgba(255,255,255,.96); }
 .sstep .zoom img { aspect-ratio: auto; height: auto; object-fit: contain; }
-.step-badge { z-index: 3; position: absolute; inset-block-start: -14px; inset-inline-start: -10px; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--gold-400); color: var(--emerald-950); font-family: var(--font-head); font-weight: 900; box-shadow: var(--shadow); }
+.step-badge { position: absolute; inset-block-start: -14px; inset-inline-start: -10px; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--gold-400); color: var(--emerald-950); font-family: var(--font-head); font-weight: 900; box-shadow: var(--shadow); }
 .sstep-text h3 { color: #fff; font-family: var(--font-head); font-weight: 800; font-size: 1.15rem; margin-bottom: 4px; }
 .sstep-text p { color: rgba(255,255,255,.76); font-size: .96rem; }
-
-/* «كيف تبدأ معنا» — creative scroll journey: dashed path draws across, steps slide in alternately along it, badges pop */
-.js .ssteps.reveal { opacity: 1; transform: none; transition: none; }
-.ssteps::after { content: ""; position: absolute; inset-inline: 26px; inset-block-start: 5px; height: 4px; border-radius: 4px; background: repeating-linear-gradient(90deg, var(--gold-400) 0 14px, transparent 14px 24px); opacity: .9; transform-origin: right; pointer-events: none; z-index: 2; }
-[dir="ltr"] .ssteps::after { transform-origin: left; }
-.js .ssteps.reveal::after { transform: scaleX(0); transition: transform 1.5s var(--ease) .25s; }
-.js .ssteps.reveal.visible::after { transform: scaleX(1); }
-.sstep { z-index: 1; }
-.js .reveal.path-step { opacity: 0; transform: translateX(54px) rotate(3deg); transition: opacity .6s var(--ease), transform .7s cubic-bezier(.22,.9,.32,1.18); transition-delay: var(--d, 0s); }
-.js .reveal.path-step:nth-child(even) { transform: translateX(-54px) rotate(-3deg); }
-[dir="ltr"] .js .reveal.path-step { transform: translateX(-54px) rotate(-3deg); }
-[dir="ltr"] .js .reveal.path-step:nth-child(even) { transform: translateX(54px) rotate(3deg); }
-.js .reveal.path-step.visible { opacity: 1; transform: none; }
-.ssteps .path-step:nth-child(1) { --d: .05s; }
-.ssteps .path-step:nth-child(2) { --d: .25s; }
-.ssteps .path-step:nth-child(3) { --d: .45s; }
-.ssteps .path-step:nth-child(4) { --d: .65s; }
-.js .path-step .step-badge { transform: scale(0); transition: transform .45s cubic-bezier(.34,1.56,.64,1); transition-delay: calc(var(--d, 0s) + .4s); }
-.js .path-step.visible .step-badge { transform: scale(1); }
-@media (max-width: 900px) { .ssteps::after { display: none; } }
-
-
 /* شريط الصور التعريفية */
 .showcase-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(14px, 2vw, 28px); align-items: center; }
 .sc-item { margin: 0; }
@@ -899,8 +877,11 @@ html[lang="en"] .art-sec p { line-height: 1.8; font-size: 1.08rem; }
 .pt { display: flex; align-items: center; gap: 16px; padding: 12px 18px; background: var(--ivory); border: 1px solid var(--line); border-radius: 14px; }
 .pt-n { display: grid; place-items: center; min-width: 44px; height: 44px; padding-inline: 8px; border-radius: 50%; background: var(--gold-200); color: var(--gold-700); font-family: var(--font-head); font-weight: 900; }
 .pt-t { font-weight: 500; }
-.jposters { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(14px, 2vw, 28px); }
-.jp { margin: 0; }
+.jposters { display: block; max-width: 520px; margin-inline: auto; }
+.jp { margin: 0 0 clamp(40px, 6vh, 64px); position: sticky; top: calc(78px + var(--i, 0) * 12px); border-radius: var(--r-lg); transform-origin: center 80px; will-change: transform, filter; }
+.jp:nth-child(1) { --i: 0; } .jp:nth-child(2) { --i: 1; } .jp:nth-child(3) { --i: 2; }
+.jp:nth-child(4) { --i: 3; } .jp:nth-child(5) { --i: 4; } .jp:nth-child(6) { --i: 5; }
+.jp .zoom { background: var(--paper); box-shadow: var(--shadow-lg); }
 .jp .zoom img { aspect-ratio: 2 / 3; height: auto; object-fit: contain; }
 .majalis { background: var(--ivory-2); }
 .majalis-grid { display: grid; grid-template-columns: minmax(0, 420px) 1fr; gap: clamp(28px, 5vw, 72px); align-items: center; justify-content: center; }

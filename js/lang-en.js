@@ -204,7 +204,7 @@ window.ASAR_EN = {
  "pk.builder.min": "minutes",
  "pk.builder.sessions": "sessions / month",
  "pk.builder.session": "sessions / month",
- "pk.builder.cta": "Request the Package on WhatsApp",
+ "pk.builder.cta": "See this package\'s price and book your trial lesson now",
  "pk.builder.hint": "The message is written automatically with the package and duration you chose, and prices and details arrive in the chat.",
  "jr.doc.sample": "A real sample from the follow-up of one of our students",
  "jr.doc.open": "Open the file",
