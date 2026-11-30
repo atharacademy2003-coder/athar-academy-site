@@ -106,9 +106,48 @@
     return ok;
   }
 
+  /* ===== مُنشئ طلب الباقة في صفحة الباقات: مدة الحصة + الباقة ثم رسالة واتساب جاهزة ===== */
+  function setupPackageBuilder() {
+    var box = document.getElementById('pkBuilder');
+    if (!box) return;
+    var cta = document.getElementById('pkBuilderCta');
+    var state = { dur: '30', pack: '8' };
+    var PACKS = {
+      ar: { '4': '4 حصص شهريًا (حصة واحدة في الأسبوع)', '8': '8 حصص شهريًا (حصتان في الأسبوع)', '12': '12 حصة شهريًا (ثلاث حصص في الأسبوع)', '16': '16 حصة شهريًا (أربع حصص في الأسبوع)' },
+      en: { '4': '4 sessions per month (one session a week)', '8': '8 sessions per month (two sessions a week)', '12': '12 sessions per month (three sessions a week)', '16': '16 sessions per month (four sessions a week)' }
+    };
+    function buildMsg() {
+      if (lang() === 'en') {
+        return ['Assalamu alaikum, I would like to request a package at Akademy Asar.', '', 'Package: ' + PACKS.en[state.pack], 'Session duration: ' + state.dur + ' minutes', '', 'Please send me the prices and details. Thank you.'].join('\n');
+      }
+      return ['السلام عليكم، أرغب في طلب باقة من أكاديمية أثر.', '', 'الباقة: ' + PACKS.ar[state.pack], 'مدة الحصة: ' + state.dur + ' دقيقة', '', 'أرجو إرسال الأسعار والتفاصيل. شكرًا لكم.'].join('\n');
+    }
+    function refresh() { cta.setAttribute('href', waLink(buildMsg())); }
+    function bind(groupId, key) {
+      var group = document.getElementById(groupId);
+      if (!group) return;
+      group.addEventListener('click', function (e) {
+        var b = e.target.closest('.pk-opt');
+        if (!b) return;
+        group.querySelectorAll('.pk-opt').forEach(function (o) { o.classList.remove('is-active'); o.setAttribute('aria-checked', 'false'); });
+        b.classList.add('is-active');
+        b.setAttribute('aria-checked', 'true');
+        state[key] = b.getAttribute('data-value');
+        refresh();
+      });
+    }
+    bind('pkDurOpts', 'dur');
+    bind('pkPackOpts', 'pack');
+    /* احسب الرابط لحظة الضغط أيضًا لالتقاط تبديل اللغة */
+    cta.addEventListener('click', refresh);
+    document.addEventListener('asar:lang', refresh);
+    refresh();
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     refreshCtas();
     document.addEventListener('asar:lang', refreshCtas);
+    setupPackageBuilder();
     document.querySelectorAll('[data-wa-cta]').forEach(function (el) {
       el.addEventListener('click', function () { el.setAttribute('href', waLink(ctaMessage(el))); });
     });

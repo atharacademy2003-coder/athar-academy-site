@@ -182,7 +182,17 @@
   /* ===== عرض الإنجازات ===== */
   function renderAchievements(data) {
     document.querySelectorAll('.js-achievements').forEach(function (wrap) {
-      var list = data.achievements || [];
+      var list = (data.achievements || []).slice();
+      /* تثبيت شهادة معيّنة في المركز الثاني (مثلًا في الرئيسية) دون تغيير ترتيب صفحة الإنجازات */
+      var pin = wrap.getAttribute('data-pin-second');
+      if (pin && list.length > 2) {
+        for (var pi = 0; pi < list.length; pi++) {
+          if ((list[pi].img || '').indexOf(pin) !== -1) {
+            if (pi > 1) { var moved = list.splice(pi, 1)[0]; list.splice(1, 0, moved); }
+            break;
+          }
+        }
+      }
       var limit = parseInt(wrap.getAttribute('data-limit') || '0', 10);
       if (limit) list = list.slice(0, limit);
       var empty = document.querySelector('.js-achievements-empty');

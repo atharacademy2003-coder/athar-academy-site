@@ -63,22 +63,39 @@ var d=document.documentElement;d.classList.add('js');d.lang=l;d.dir=l==='ar'?'rt
 <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
 
 <main id="main">
-<section class="page-hero">
-  <div class="page-hero-art" aria-hidden="true"></div>
-  <div class="container page-hero-inner">
-    <nav class="crumbs" data-i18n-attr="aria-label:nav.breadcrumb" aria-label="مسار التنقل">
-      <ol>
-        <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
-        
-        <li aria-current="page"><span data-i18n="nav.journey">رحلة أثر</span></li>
-      </ol>
-    </nav>
-    <p class="eyebrow eyebrow-light"><span data-i18n="jr.eyebrow">نظام النقاط والمستويات</span></p>
-    <h1 data-i18n="nav.journey">رحلة أثر</h1>
-    <p class="page-hero-lead" data-i18n="jr.hero.p">نظام تحفيزي للطالب: يجمع نقاطًا على كل خطوة في رحلته مع القرآن، ويرتقي بين مستويات من «بداية الأثر» إلى «تاج الأثر».</p>
-    
+<section class="section jr-intro">
+  <div class="container">
+    <header class="section-head ">
+    <p class="eyebrow"><span data-i18n="jr.intro.eyebrow">مجموعة الأوسمة</span></p>
+    <h2 class="section-title" data-i18n="jr.intro.title">تعرّف على الأوسمة قبل أن تبدأ الرحلة</h2>
+    <p class="section-lead" data-i18n="jr.intro.p">خمسة أوسمة تنتظر الطالب في رحلة الأثر، من «نور الأثر» إلى «تاج الأثر». كل وسام محطة يصل إليها بنقاطه، ويحصل معه على شهادة تهنئة باسمه.</p>
+  </header>
+    <div class="badges badges-intro">
+    <figure class="bd bd-overview reveal zoom-path"><button type="button" class="zoom" data-lightbox="badges" data-full="assets/images/badges/overview.jpg" data-alt-ar="أوسمة أكاديمية أثر: نور الأثر 50 نقطة، همة الأثر 100، صانع الأثر 150، سفير الأثر 200، تاج الأثر 500" data-alt-en="Akademy Asar badges: Light of Athar 50 points, Determination 100, Maker 150, Ambassador 200, Crown 500">
+        <img src="assets/images/badges/overview-720.jpg" alt="أوسمة أكاديمية أثر: نور الأثر 50 نقطة، همة الأثر 100، صانع الأثر 150، سفير الأثر 200، تاج الأثر 500" width="720" height="480" style="aspect-ratio:720/480" loading="lazy" decoding="async"><span class="zoom-hint"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8v6M8 11h6"/></svg></span></button></figure>
+    </div>
   </div>
 </section>
+<section class="section section-paper">
+  <div class="container points-grid">
+    <div class="points-copy reveal">
+      <p class="eyebrow"><span data-i18n="jr.pt.eyebrow">تقسيم النقاط</span></p>
+      <h2 class="section-title" data-i18n="jr.pt.title">كيف يجمع الطالب نقاطه؟</h2>
+      <p class="section-lead" data-i18n="jr.pt.desc">نقاط واضحة على التزام الطالب وتفاعله وأدبه.</p>
+    </div>
+    <ul class="points">
+      <li class="pt reveal"><span class="pt-n" dir="ltr"><bdi>1</bdi></span><span class="pt-t" data-i18n="jr.pt.1">للحفظ</span></li>
+      <li class="pt reveal"><span class="pt-n" dir="ltr"><bdi>1</bdi></span><span class="pt-t" data-i18n="jr.pt.2">للمراجعة</span></li>
+      <li class="pt reveal"><span class="pt-n" dir="ltr"><bdi>1</bdi></span><span class="pt-t" data-i18n="jr.pt.3">للتفاعل</span></li>
+      <li class="pt reveal"><span class="pt-n" dir="ltr"><bdi>1</bdi></span><span class="pt-t" data-i18n="jr.pt.4">للواجب</span></li>
+      <li class="pt reveal"><span class="pt-n" dir="ltr"><bdi>1</bdi></span><span class="pt-t" data-i18n="jr.pt.5">للدخول في الموعد</span></li>
+      <li class="pt reveal"><span class="pt-n" dir="ltr"><bdi>2</bdi></span><span class="pt-t" data-i18n="jr.pt.6">لأداء الصلوات</span></li>
+      <li class="pt reveal"><span class="pt-n" dir="ltr"><bdi>5</bdi></span><span class="pt-t" data-i18n="jr.pt.7">للأدب طوال الشهر</span></li>
+      <li class="pt reveal"><span class="pt-n" dir="ltr"><bdi>10</bdi></span><span class="pt-t" data-i18n="jr.pt.8">للفوز بتحدي الأكاديمية</span></li>
+    </ul>
+  </div>
+</section>
+
 <section class="section">
   <div class="container">
     <header class="section-head ">
@@ -105,42 +122,37 @@ var d=document.documentElement;d.classList.add('js');d.lang=l;d.dir=l==='ar'?'rt
     <p class="section-lead" data-i18n="jr.bd.desc">عند بلوغ كل مستوى يحصل الطالب على وسام وشهادة تهنئة باسمه.</p>
   </header>
     <div class="badges">
-      <figure class="bd bd-overview reveal"><button type="button" class="zoom" data-lightbox="badges" data-full="assets/images/badges/overview.jpg" data-alt-ar="أوسمة أكاديمية أثر: نور الأثر 50 نقطة، همة الأثر 100، صانع الأثر 150، سفير الأثر 200، تاج الأثر 500" data-alt-en="Akademy Asar badges: Light of Athar 50 points, Determination 100, Maker 150, Ambassador 200, Crown 500">
-        <img src="assets/images/badges/overview-720.jpg" alt="أوسمة أكاديمية أثر: نور الأثر 50 نقطة، همة الأثر 100، صانع الأثر 150، سفير الأثر 200، تاج الأثر 500" width="720" height="480" style="aspect-ratio:720/480" loading="lazy" decoding="async"><span class="zoom-hint"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8v6M8 11h6"/></svg></span></button></figure><span class="flex-break" aria-hidden="true"></span>
-      <figure class="bd bd-noor reveal"><button type="button" class="zoom" data-lightbox="badges" data-full="assets/images/badges/noor.jpg" data-alt-ar="شهادة نور الأثر: تهنئة للطالب بهذا الإنجاز المشرق ودعوة للاستمرار في التعلم" data-alt-en="Light of Athar certificate: congratulating the student on this bright achievement and encouraging them to keep learning">
+      <span class="flex-break" aria-hidden="true"></span>
+      <figure class="bd bd-noor reveal zoom-path"><button type="button" class="zoom" data-lightbox="badges" data-full="assets/images/badges/noor.jpg" data-alt-ar="شهادة نور الأثر: تهنئة للطالب بهذا الإنجاز المشرق ودعوة للاستمرار في التعلم" data-alt-en="Light of Athar certificate: congratulating the student on this bright achievement and encouraging them to keep learning">
         <img src="assets/images/badges/noor-720.jpg" alt="شهادة نور الأثر: تهنئة للطالب بهذا الإنجاز المشرق ودعوة للاستمرار في التعلم" width="720" height="720" style="aspect-ratio:720/720" loading="lazy" decoding="async"><span class="zoom-hint"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8v6M8 11h6"/></svg></span></button></figure>
-      <figure class="bd bd-himma reveal"><button type="button" class="zoom" data-lightbox="badges" data-full="assets/images/badges/himma.jpg" data-alt-ar="شهادة همة الأثر: تهنئة للطالب على تميزه في تعلم كتاب الله" data-alt-en="Determination of Athar certificate: congratulating the student on excelling in learning the Book of Allah">
+      <figure class="bd bd-himma reveal zoom-path zoom-flip"><button type="button" class="zoom" data-lightbox="badges" data-full="assets/images/badges/himma.jpg" data-alt-ar="شهادة همة الأثر: تهنئة للطالب على تميزه في تعلم كتاب الله" data-alt-en="Determination of Athar certificate: congratulating the student on excelling in learning the Book of Allah">
         <img src="assets/images/badges/himma-720.jpg" alt="شهادة همة الأثر: تهنئة للطالب على تميزه في تعلم كتاب الله" width="600" height="720" style="aspect-ratio:600/720" loading="lazy" decoding="async"><span class="zoom-hint"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8v6M8 11h6"/></svg></span></button></figure>
-      <figure class="bd bd-sanea reveal"><button type="button" class="zoom" data-lightbox="badges" data-full="assets/images/badges/sanea.jpg" data-alt-ar="شهادة صانع الأثر: تهنئة للطالب على اجتهاده وخطواته الثابتة نحو الخير" data-alt-en="Maker of Athar certificate: congratulating the student on their diligence and steady steps toward goodness">
+      <figure class="bd bd-sanea reveal zoom-path"><button type="button" class="zoom" data-lightbox="badges" data-full="assets/images/badges/sanea.jpg" data-alt-ar="شهادة صانع الأثر: تهنئة للطالب على اجتهاده وخطواته الثابتة نحو الخير" data-alt-en="Maker of Athar certificate: congratulating the student on their diligence and steady steps toward goodness">
         <img src="assets/images/badges/sanea-720.jpg" alt="شهادة صانع الأثر: تهنئة للطالب على اجتهاده وخطواته الثابتة نحو الخير" width="720" height="480" style="aspect-ratio:720/480" loading="lazy" decoding="async"><span class="zoom-hint"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8v6M8 11h6"/></svg></span></button></figure>
-      <figure class="bd bd-safeer reveal"><button type="button" class="zoom" data-lightbox="badges" data-full="assets/images/badges/safeer.jpg" data-alt-ar="شهادة سفير الأثر: تهنئة للطالب على تميزه وقدوته في الأخلاق والاجتهاد" data-alt-en="Ambassador of Athar certificate: congratulating the student on their excellence and role-model conduct and diligence">
+      <figure class="bd bd-safeer reveal zoom-path zoom-flip"><button type="button" class="zoom" data-lightbox="badges" data-full="assets/images/badges/safeer.jpg" data-alt-ar="شهادة سفير الأثر: تهنئة للطالب على تميزه وقدوته في الأخلاق والاجتهاد" data-alt-en="Ambassador of Athar certificate: congratulating the student on their excellence and role-model conduct and diligence">
         <img src="assets/images/badges/safeer-720.jpg" alt="شهادة سفير الأثر: تهنئة للطالب على تميزه وقدوته في الأخلاق والاجتهاد" width="720" height="720" style="aspect-ratio:720/720" loading="lazy" decoding="async"><span class="zoom-hint"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8v6M8 11h6"/></svg></span></button></figure>
-      <figure class="bd bd-taj reveal"><button type="button" class="zoom" data-lightbox="badges" data-full="assets/images/badges/taj.jpg" data-alt-ar="شهادة تاج الأثر: تهنئة للطالب ببلوغ أعلى مستوى في رحلة الأثر" data-alt-en="Crown of Athar certificate: congratulating the student on reaching the highest level of the Athar Journey">
+      <figure class="bd bd-taj reveal zoom-path"><button type="button" class="zoom" data-lightbox="badges" data-full="assets/images/badges/taj.jpg" data-alt-ar="شهادة تاج الأثر: تهنئة للطالب ببلوغ أعلى مستوى في رحلة الأثر" data-alt-en="Crown of Athar certificate: congratulating the student on reaching the highest level of the Athar Journey">
         <img src="assets/images/badges/taj-720.jpg" alt="شهادة تاج الأثر: تهنئة للطالب ببلوغ أعلى مستوى في رحلة الأثر" width="480" height="720" style="aspect-ratio:480/720" loading="lazy" decoding="async"><span class="zoom-hint"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8v6M8 11h6"/></svg></span></button></figure>
     </div>
   </div>
 </section>
 
-<section class="section">
-  <div class="container points-grid">
-    <div class="points-copy reveal">
-      <p class="eyebrow"><span data-i18n="jr.pt.eyebrow">تقسيم النقاط</span></p>
-      <h2 class="section-title" data-i18n="jr.pt.title">كيف يجمع الطالب نقاطه؟</h2>
-      <p class="section-lead" data-i18n="jr.pt.desc">نقاط واضحة على التزام الطالب وتفاعله وأدبه.</p>
-    </div>
-    <ul class="points">
-      <li class="pt reveal"><span class="pt-n" dir="ltr"><bdi>1</bdi></span><span class="pt-t" data-i18n="jr.pt.1">للحفظ</span></li>
-      <li class="pt reveal"><span class="pt-n" dir="ltr"><bdi>1</bdi></span><span class="pt-t" data-i18n="jr.pt.2">للمراجعة</span></li>
-      <li class="pt reveal"><span class="pt-n" dir="ltr"><bdi>1</bdi></span><span class="pt-t" data-i18n="jr.pt.3">للتفاعل</span></li>
-      <li class="pt reveal"><span class="pt-n" dir="ltr"><bdi>1</bdi></span><span class="pt-t" data-i18n="jr.pt.4">للواجب</span></li>
-      <li class="pt reveal"><span class="pt-n" dir="ltr"><bdi>1</bdi></span><span class="pt-t" data-i18n="jr.pt.5">للدخول في الموعد</span></li>
-      <li class="pt reveal"><span class="pt-n" dir="ltr"><bdi>2</bdi></span><span class="pt-t" data-i18n="jr.pt.6">لأداء الصلوات</span></li>
-      <li class="pt reveal"><span class="pt-n" dir="ltr"><bdi>5</bdi></span><span class="pt-t" data-i18n="jr.pt.7">للأدب طوال الشهر</span></li>
-      <li class="pt reveal"><span class="pt-n" dir="ltr"><bdi>10</bdi></span><span class="pt-t" data-i18n="jr.pt.8">للفوز بتحدي الأكاديمية</span></li>
-    </ul>
+<section class="page-hero">
+  <div class="page-hero-art" aria-hidden="true"></div>
+  <div class="container page-hero-inner">
+    <nav class="crumbs" data-i18n-attr="aria-label:nav.breadcrumb" aria-label="مسار التنقل">
+      <ol>
+        <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
+        
+        <li aria-current="page"><span data-i18n="nav.journey">رحلة أثر</span></li>
+      </ol>
+    </nav>
+    <p class="eyebrow eyebrow-light"><span data-i18n="jr.eyebrow">نظام النقاط والمستويات</span></p>
+    <h1 data-i18n="nav.journey">رحلة أثر</h1>
+    <p class="page-hero-lead" data-i18n="jr.hero.p">نظام تحفيزي للطالب: يجمع نقاطًا على كل خطوة في رحلته مع القرآن، ويرتقي بين مستويات من «بداية الأثر» إلى «تاج الأثر».</p>
+    
   </div>
 </section>
-
 <section class="section">
   <div class="container">
     <header class="section-head ">
@@ -174,15 +186,15 @@ var d=document.documentElement;d.classList.add('js');d.lang=l;d.dir=l==='ar'?'rt
     <ol class="timeline">
       <li class="stage reveal">
         <span class="stage-num">1</span>
-        <div class="stage-body"><h3 data-i18n="jr.1.t">تقييم المستوى</h3><p data-i18n="jr.1.p">في الحصة التجريبية المجانية يتعرّف المعلم على مستوى الطالب، ويُعدّ تقريرًا بتقييم مستواه.</p><div class="gal" hidden><p class="gal-label"><span data-i18n="jr.samples">نماذج</span></p><div class="gal-grid js-gallery" data-key="assessment"></div></div></div>
+        <div class="stage-body"><h3 data-i18n="jr.1.t">تقييم المستوى</h3><p data-i18n="jr.1.p">في الحصة التجريبية المجانية يتعرّف المعلم على مستوى الطالب، ويُعدّ تقريرًا بتقييم مستواه.</p><div class="gal" hidden><p class="gal-label"><span data-i18n="jr.samples">نماذج</span></p><div class="gal-grid js-gallery" data-key="assessment"></div></div><div class="doc-sample"><a class="doc-card" href="assets/docs/level-assessment-sample.pdf" target="_blank" rel="noopener"><span class="doc-ic"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></span><span class="doc-text"><strong data-i18n="jr.doc.assessment.t">نموذج تقييم المستوى</strong><small><span data-i18n="jr.doc.sample">نموذج فعلي من متابعة طالب من طلابنا</span> — <span data-i18n="jr.doc.open">اضغط لفتح الملف</span></small></span></a></div></div>
       </li>
       <li class="stage reveal">
         <span class="stage-num">2</span>
-        <div class="stage-body"><h3 data-i18n="jr.2.t">خطة العمل</h3><p data-i18n="jr.2.p">تُبنى خطة عمل واضحة على مستوى الطالب، توضح ما سيتعلمه وكيف يتقدّم.</p><div class="gal" hidden><p class="gal-label"><span data-i18n="jr.samples">نماذج</span></p><div class="gal-grid js-gallery" data-key="plan"></div></div></div>
+        <div class="stage-body"><h3 data-i18n="jr.2.t">خطة العمل</h3><p data-i18n="jr.2.p">تُبنى خطة عمل واضحة على مستوى الطالب، توضح ما سيتعلمه وكيف يتقدّم.</p><div class="gal" hidden><p class="gal-label"><span data-i18n="jr.samples">نماذج</span></p><div class="gal-grid js-gallery" data-key="plan"></div></div><div class="doc-sample"><a class="doc-card" href="assets/docs/work-plan-sample.pdf" target="_blank" rel="noopener"><span class="doc-ic"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></span><span class="doc-text"><strong data-i18n="jr.doc.plan.t">نموذج خطة العمل</strong><small><span data-i18n="jr.doc.sample">نموذج فعلي من متابعة طالب من طلابنا</span> — <span data-i18n="jr.doc.open">اضغط لفتح الملف</span></small></span></a></div></div>
       </li>
       <li class="stage reveal">
         <span class="stage-num">3</span>
-        <div class="stage-body"><h3 data-i18n="jr.3.t">التقرير الشهري</h3><p data-i18n="jr.3.p">تقرير شهري يوضح لوليّ الأمر ما أنجزه الطالب ومستواه.</p><div class="gal" hidden><p class="gal-label"><span data-i18n="jr.samples">نماذج</span></p><div class="gal-grid js-gallery" data-key="monthly"></div></div></div>
+        <div class="stage-body"><h3 data-i18n="jr.3.t">التقرير الشهري</h3><p data-i18n="jr.3.p">تقرير شهري يوضح لوليّ الأمر ما أنجزه الطالب ومستواه.</p><div class="gal" hidden><p class="gal-label"><span data-i18n="jr.samples">نماذج</span></p><div class="gal-grid js-gallery" data-key="monthly"></div></div><div class="doc-sample"><a class="doc-card" href="assets/docs/monthly-report-sample.pdf" target="_blank" rel="noopener"><span class="doc-ic"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></span><span class="doc-text"><strong data-i18n="jr.doc.monthly.t">نموذج التقرير الشهري</strong><small><span data-i18n="jr.doc.sample">نموذج فعلي من متابعة طالب من طلابنا</span> — <span data-i18n="jr.doc.open">اضغط لفتح الملف</span></small></span></a></div></div>
       </li>
       <li class="stage reveal">
         <span class="stage-num">4</span>
