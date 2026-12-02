@@ -532,7 +532,7 @@ window.ASAR_EN = {
  "team.t.18": "Shaheen",
  "team.t.19": "Ahmed Naeem",
  "team.t.20": "Heba Ghoneim",
- "team.t.21": "Afnan",
+ "team.t.21": "Afnan Gamal",
  "team.teachers": "Our Teachers",
  "spot.eyebrow": "Honoring Excellence",
  "spot.hero.lead": "At Akademy Asar, we celebrate the most outstanding of our teachers every month, in recognition of their efforts and dedication to teaching the Book of Allah.",
