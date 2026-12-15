@@ -5,3 +5,4 @@ Allow: /
 # فيُضاف هنا سطر Sitemap وينشأ sitemap.xml تلقائيًا.
 
 Sitemap: https://atharacademy2003-coder.github.io/athar-academy-site/sitemap.xml
+Sitemap: https://atharacademy2003-coder.github.io/athar-academy-site/sitemap-index.xml
