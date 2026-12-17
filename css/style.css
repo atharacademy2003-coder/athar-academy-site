@@ -629,6 +629,7 @@ html[lang="en"] .about-quote blockquote { line-height: 1.5; }
 .tcard:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); border-color: var(--gold-300); }
 .tcard .avatar { margin-bottom: 14px; transition: border-color .3s, transform .4s var(--ease); }
 .tcard:hover .avatar { border-color: var(--gold-400); transform: scale(1.04); }
+.tcard-fullname, .tcard-fullrole { display: none; }
 .tcard-name { font-family: var(--font-head); font-weight: 800; font-size: 1.12rem; color: var(--emerald-900); line-height: 1.4; }
 .team-role { color: var(--gold-700); font-weight: 700; font-size: .92rem; }
 .tcard-more { position: absolute; inset-block-end: 12px; inset-inline-end: 14px; color: var(--gold-500); opacity: 0; transition: opacity .25s; }
@@ -645,6 +646,21 @@ html[lang="en"] .about-quote blockquote { line-height: 1.5; }
 .tmodal-close { position: absolute; inset-block-start: 12px; inset-inline-end: 12px; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; color: var(--muted); transition: background-color .2s, color .2s; }
 .tmodal-close:hover { background: var(--ivory-2); color: var(--emerald-900); }
 .tmodal-close .ic { width: 20px; height: 20px; }
+/* ملف المعلم الكامل داخل النافذة (نبذة · مؤهلات · مهارات) */
+.tmodal-card.has-profile { width: min(600px, 100%); padding-top: 34px; }
+.tmodal-card.has-profile .avatar-lg { width: 92px; height: 92px; }
+.tmodal-card.has-profile h2 { margin-top: 12px; }
+.tprofile-body { text-align: start; margin-bottom: 22px; }
+.tprofile-lead { color: var(--muted); font-size: .98rem; line-height: 1.95; margin-bottom: 18px; }
+.tprofile-block { border-top: 1px solid var(--line); padding-top: 15px; margin-top: 15px; }
+.tprofile-h { font-family: var(--font-head); font-size: 1.02rem; font-weight: 800; color: var(--emerald-900); margin-bottom: 10px; }
+.tprofile-list { display: grid; gap: 8px; }
+.tprofile-list li { position: relative; padding-inline-start: 21px; color: var(--muted); font-size: .93rem; line-height: 1.8; }
+.tprofile-list li::before { content: ""; position: absolute; inset-inline-start: 3px; inset-block-start: .68em; width: 7px; height: 7px; border-radius: 1px; transform: rotate(45deg); background: var(--gold-400); }
+.tprofile-aim { margin-bottom: 18px; padding: 13px 16px; background: var(--ivory-2); border-inline-start: 3px solid var(--gold-400); border-radius: 10px; }
+.tprofile-aim-label { display: block; font-family: var(--font-head); font-weight: 800; font-size: .78rem; letter-spacing: .06em; color: var(--gold-700); margin-bottom: 5px; }
+.tprofile-aim p { color: var(--ink); font-size: .95rem; line-height: 1.9; }
+.tprofile-audience { margin-top: 16px; padding: 12px 15px; background: var(--emerald-100); border-inline-start: 3px solid var(--emerald-600); border-radius: 10px; color: var(--emerald-900); font-size: .92rem; line-height: 1.85; }
 
 /* ---------- 14) الإنجازات: عارض الصور ---------- */
 .lightbox { position: fixed; inset: 0; z-index: 200; display: none; align-items: center; justify-content: center; padding: 64px 20px 40px; background: rgba(4, 22, 16, .95); }

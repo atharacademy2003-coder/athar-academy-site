@@ -398,6 +398,9 @@
     var avatarEl = modal.querySelector('.js-team-modal-avatar');
     var nameEl = modal.querySelector('.js-team-modal-name');
     var roleEl = modal.querySelector('.js-team-modal-role');
+    var profileEls = modal.querySelectorAll('.js-team-modal-profile');
+    var pendingEl = modal.querySelector('.js-team-modal-pending');
+    var cardEl = modal.querySelector('.tmodal-card');
     var closeBtn = modal.querySelector('.js-team-modal-close');
     var opener = null;
 
@@ -405,8 +408,18 @@
       opener = card;
       var av = card.querySelector('.avatar');
       avatarEl.style.backgroundImage = av ? av.style.backgroundImage : '';
-      nameEl.textContent = (card.querySelector('.tcard-name') || {}).textContent || '';
-      roleEl.textContent = (card.querySelector('.team-role') || {}).textContent || '';
+      nameEl.textContent = (card.querySelector('.tcard-fullname') || card.querySelector('.tcard-name') || {}).textContent || '';
+      roleEl.textContent = (card.querySelector('.tcard-fullrole') || card.querySelector('.team-role') || {}).textContent || '';
+      /* من عنده ملف تعريف كامل نعرض ملفه، وغيره تظهر رسالة «البيانات قيد الاستكمال» */
+      var key = card.getAttribute('data-profile') || '';
+      var hasProfile = false;
+      profileEls.forEach(function (el) {
+        var match = key !== '' && el.getAttribute('data-profile-id') === key;
+        el.hidden = !match;
+        if (match) hasProfile = true;
+      });
+      if (pendingEl) pendingEl.hidden = hasProfile;
+      if (cardEl) cardEl.classList.toggle('has-profile', hasProfile);
       modal.classList.add('show');
       modal.setAttribute('aria-hidden', 'false');
       document.body.style.overflow = 'hidden';
@@ -431,8 +444,8 @@
     /* تحديث اسم المعلم داخل النافذة عند تبديل اللغة وهي مفتوحة */
     document.addEventListener('asar:lang', function () {
       if (modal.classList.contains('show') && opener) {
-        nameEl.textContent = (opener.querySelector('.tcard-name') || {}).textContent || '';
-        roleEl.textContent = (opener.querySelector('.team-role') || {}).textContent || '';
+        nameEl.textContent = (opener.querySelector('.tcard-fullname') || opener.querySelector('.tcard-name') || {}).textContent || '';
+        roleEl.textContent = (opener.querySelector('.tcard-fullrole') || opener.querySelector('.team-role') || {}).textContent || '';
       }
     });
   }
